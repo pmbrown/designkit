@@ -60,71 +60,76 @@
       
     // Borders
     @if $enable-borders-breakpoints {
-      @each $name, $prop in $border-props { 
-        .#{$name}-none-#{$breakpoint} {
-          #{$prop}: none;        
-        }
+      .bd-none-#{$breakpoint} {
+        border: none;
       }
       
       @each $name, $prop in $border-props {
-        .#{$name}-#{$breakpoint} {
-          #{$prop}: $border-values;        
+        .bd-#{$name}-none-#{$breakpoint} {
+          border-#{$prop}: none;        
         }
       }
-    } // end-borders
-    
-    // Border widths
-    @if $enable-border-widths-breakpoints {
+      
+      .bd-#{$breakpoint} {
+        border: $border-values;
+      }
+        
       @each $name, $prop in $border-props {
-        @each $mod, $value in $border-widths {
-          .#{$name}-#{$mod}-#{$breakpoint} {
-            #{$prop}-width: $value;        
-          }    
-        } 
+        .bd-#{$name}-#{$breakpoint} {
+          border-#{$prop}: $border-values;        
+        }
+      }
+
+      @each $mod, $value in $border-widths {
+        .bd-#{$mod}-#{$breakpoint} {
+          border-width: $value;
+        }
+        
+        @each $name, $prop in $border-props {
+          .bd-#{$name}-#{$mod}-#{$breakpoint} {
+            border-#{$prop}-width: $value;        
+          }  
+        }     
       }
     } // end-border-widths
      
     // Radius
-    @if $enable-radius-breakpoints {
-      .rd-#{$breakpoint} {
-        border-radius: var(--rd-#{$breakpoint});
-      }
-        
-      @each $name, $value in $border-radius-values {
-        .#{$name}-#{$breakpoint} {
-          border-radius: var(--#{$name});
-        }
-      }
-        
-      @each $name, $value in $border-radius-single-values {
-        .#{$name}-#{$breakpoint} {
-          border-radius: var(--#{$name});
+    @if $enable-border-radius-breakpoints {
+      @each $name, $value in $border-radius {
+        .rd-#{$name}-#{$breakpoint} {
+          border-radius: var(--rd-#{$name});
         }
       }
 
-      @each $name, $value in $border-radius-values {
-        @each $class, $start, $end in $radius-props {
-          .#{$name}-#{$class}-#{$breakpoint} {
-            #{$start}: var(--#{$name});
-            #{$end}: var(--#{$name});
+      @each $name, $value in $border-radius-single {
+        .rd-#{$name}-#{$breakpoint} {
+          border-radius: var(--rd-#{$name});
+        }
+      }
+
+      @each $name, $value in $border-radius {
+        @each $class, $start, $end in $border-radius-props {
+          .rd-#{$name}-#{$class}-#{$breakpoint} {
+            border-#{$start}-radius: var(--rd-#{$name});
+            border-#{$end}-radius: var(--rd-#{$name});
           }
         }
       }
     } // end-radius
     
     // Inner radius
-    @if $enable-inner-radius-breakpoints {
-      @each $name, $value in $border-radius-inner-values {
-        .#{$name}-inner-#{$breakpoint} {
-          border-radius: calc(var(--#{$name}) - #{$border-radius-inner-width});
+    @if $enable-border-radius-inner-breakpoints {
+      @each $name, $value in $border-radius-inner {
+        .rd-#{$name}-inner-#{$breakpoint} {
+          border-radius: calc(var(--rd-#{$name}) - #{$border-width});
         }
       }
-    
-      @each $name, $value in $border-radius-inner-values {
-        @each $class, $start, $end in $radius-props {
-          .#{$name}-#{$class}-inner-#{$breakpoint} {
-            #{$start}: calc(var(--#{$name}) - #{$border-radius-inner-width});
-            #{$end}: calc(var(--#{$name}) - #{$border-radius-inner-width});
+
+      @each $name, $value in $border-radius-inner {
+        @each $class, $start, $end in $border-radius-props {
+          .rd-#{$name}-#{$class}-inner-#{$breakpoint} {
+            border-#{$start}-radius: calc(var(--rd-#{$name}) - #{$border-width});
+            border-#{$end}-radius: calc(var(--rd-#{$name}) - #{$border-width});
           }
         }
       }
@@ -140,8 +145,8 @@
     // Flex   
     @each $property, $property-map in $flex-values {
       @each $utility, $value in $property-map {
-        .#{$utility}-#{$breakpoint} {
-          #{$property}: #{$value};
+        .flex-#{$utility}-#{$breakpoint} {
+          flex-#{$property}: #{$value};
         }
       }
     }
@@ -154,27 +159,37 @@
     }
     
     @for $value from 1 through $grid-columns {
-      .#{$grid-values-class}-#{$value}-#{$breakpoint} {
+      .g-#{$value}-#{$breakpoint} {
         --cols: #{$value};
       }
     }
     
     @if $enable-grid-layouts {
-      @each $class, $prop, $span in $grid-layout-columns {
-        @for $value from 1 through $grid-columns {
-          .#{$class}-#{$value}-#{$breakpoint} {
-              #{$prop}: #{$span} $value;
-          }
+      @for $value from 1 through $grid-columns {
+        .col-#{$value}-#{$breakpoint} {
+          grid-column: auto / span $value;
+        }
+        .col-start-#{$value}-#{$breakpoint} {
+          grid-column-start: $value;
+        }  
+        .col-end-#{$value}-#{$breakpoint} {
+          grid-column-end: $value;
         }
       }
          
-      @each $class, $prop, $span in $grid-layout-rows {
-        @for $value from 1 through $grid-rows {
-          .#{$class}-#{$value}-#{$breakpoint} {
-            #{$prop}: #{$span} $value;
-          }
+      @for $value from 1 through $grid-rows {
+        .row-#{$value}-#{$breakpoint} {
+          grid-row: auto / span $value;
         }
-      }    
+      
+        .row-start-#{$value}-#{$breakpoint} {
+          grid-row-start: $value;
+        }
+      
+        .row-end-#{$value}-#{$breakpoint} {
+          grid-row-end: $value;
+        }
+      }  
     }
     
     // Align

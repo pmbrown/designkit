@@ -30,7 +30,7 @@
     color: var(--link-visited, color-mix(var(--link) 85%, #fff));
   }
   
-  &:hover, &:focus {
+  &:hover, &:focus-visible {
     color: var(--link-hover, color-mix(var(--link) 70%, #fff));
     text-decoration: var(--link-decor-hover, none); 
   }
@@ -42,7 +42,7 @@
 }
 
 :where(h1, h2, h3, h4, h5, h6) {
-  font-weight: var(--heading-fw, bold);
+  font-weight: var(--heading-fw, revert);
   line-height: var(--heading-lh, var(--lh-2));
   text-wrap: var(--heading-tw, pretty);
   letter-spacing: var(--heading-ls, inherit);
@@ -92,10 +92,6 @@
   margin-block-end: var(--para-mb, 1rem);
 }
 
-:where(small) {
-  font-size: var(--small-fs, 0.875em);
-}
-
 :where(ol, ul, dl) {
   text-wrap: var(--list-tw, pretty);
   margin-block-end: var(--list-mb, 1rem);
@@ -119,6 +115,10 @@
 
 :where(dd) {
   margin-inline-start: var(--dd-ms, 1rem);
+}
+
+:where(small) {
+  font-size: var(--small-fs, 0.875em);
 }
 
 :where(abbr[title]) {
@@ -238,6 +238,10 @@
 
 :where(optgroup, select, [type=color]) {
   cursor: pointer;
+}
+
+:where(select) {
+  appearance: base-select;
 }
 
 :where(textarea) {

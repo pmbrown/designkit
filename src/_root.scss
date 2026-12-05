@@ -3,7 +3,7 @@
 // ------------------------------------------------------------
 @use "config" as *;
 
-/*! DesignKit v#{$version} - Copyright (c) 2026 Phil Brown */
+/*! Designkit#{$version} v#{$release} - Copyright (c) 2026 Phil Brown */
 
 #{$root-variables} {
   @each $name, $value in $font-stack {
@@ -31,7 +31,7 @@
   }
 
   @each $name, $value in $border-radius-tokens {
-    --#{$name}: #{$value};
+    --rd-#{$name}: #{$value};
   }
 
   @each $name, $value in $custom-tokens {

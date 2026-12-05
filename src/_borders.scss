@@ -3,63 +3,71 @@
 // ------------------------------------------------------------
 @use "config" as *;
 
-@each $name, $prop in $border-props { 
-  .#{$name}-none {
-    #{$prop}: none;        
-  }
-}
-  
-@each $name, $prop in $border-props {
-  .#{$name} {
-    #{$prop}: $border-values;        
-  }
+.bd-none {
+  border: none;
 }
 
 @each $name, $prop in $border-props {
-  @each $mod, $value in $border-widths {
-    .#{$name}-#{$mod} {
-      #{$prop}-width: $value;        
-    }    
-  } 
-}
-
-.rd {
-  border-radius: var(--rd);
-}
-
-@each $name, $value in $border-radius-values {
-  .#{$name} {
-    border-radius: var(--#{$name});
+  .bd-#{$name}-none {
+    border-#{$prop}: none;        
   }
 }
 
-@each $name, $value in $border-radius-single-values {
-  .#{$name} {
-    border-radius: var(--#{$name});
+.bd {
+  border: $border-values;
+}
+  
+@each $name, $prop in $border-props {
+  .bd-#{$name} {
+    border-#{$prop}: $border-values;        
+  }
+}
+
+@each $mod, $value in $border-widths {
+  .bd-#{$mod} {
+    border-width: $value;
+  }
+  
+  @each $name, $prop in $border-props {
+    .bd-#{$name}-#{$mod} {
+      border-#{$prop}-width: $value;        
+    }  
+  }     
+} 
+
+@each $name, $value in $border-radius {
+  .rd-#{$name} {
+    border-radius: var(--rd-#{$name});
+  }
+}
+
+@each $name, $value in $border-radius-single {
+  .rd-#{$name} {
+    border-radius: var(--rd-#{$name});
   }
 }
   
-@each $name, $value in $border-radius-values {
-  @each $class, $start, $end in $radius-props {
-    .#{$name}-#{$class} {
-      #{$start}: var(--#{$name});
-      #{$end}: var(--#{$name});
+@each $name, $value in $border-radius {
+  @each $class, $start, $end in $border-radius-props {
+    .rd-#{$name}-#{$class} {
+      border-#{$start}-radius: var(--rd-#{$name});
+      border-#{$end}-radius: var(--rd-#{$name});
     }
   }
 }
 
-@if $enable-inner-radius {
-  @each $name, $value in $border-radius-inner-values {
-    .#{$name}-inner {
-      border-radius: calc(var(--#{$name}) - #{$border-radius-inner-width});
+@if $enable-border-radius-inner {
+  @each $name, $value in $border-radius-inner {
+    .rd-#{$name}-inner {
+      border-radius: calc(var(--rd-#{$name}) - #{$border-width});
     }
   }
 
-  @each $name, $value in $border-radius-inner-values {
-    @each $class, $start, $end in $radius-props {
-      .#{$name}-#{$class}-inner {
-        #{$start}: calc(var(--#{$name}) - #{$border-radius-inner-width});
-        #{$end}: calc(var(--#{$name}) - #{$border-radius-inner-width});
+  @each $name, $value in $border-radius-inner {
+    @each $class, $start, $end in $border-radius-props {
+      .rd-#{$name}-#{$class}-inner {
+        border-#{$start}-radius: calc(var(--rd-#{$name}) - #{$border-width});
+        border-#{$end}-radius: calc(var(--rd-#{$name}) - #{$border-width});
       }
     }
   }

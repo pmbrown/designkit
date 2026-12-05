@@ -26,18 +26,18 @@
 // Flex
 @each $property, $property-map in $flex-values {
   @each $utility, $value in $property-map {
-    .#{$utility} {
-      #{$property}: #{$value};
+    .flex-#{$utility} {
+      flex-#{$property}: #{$value};
     }
   }
 }
 
 // Grids
-.#{$grid-columns-class}, .#{$grid-autofit-class},
-[class*=#{$grid-columns-class}-], [class*=#{$grid-autofit-class}-] {
-  @each $name, $value in $grid-template-defaults {
-    #{$name}: #{$value};
-  }
+.grid-columns, .grid-autofit,
+[class*=grid-columns-], [class*=grid-autofit-] {
+  --rows: repeat(var(--gtr, 1), minmax(0, 1fr));
+  display: grid;
+  grid-template-rows: var(--rows);
 }
 
 @each $name, $value in $grid-template-values {
@@ -47,26 +47,36 @@
 }
 
 @for $value from 1 through $grid-columns {
-  .#{$grid-values-class}-#{$value} {
+  .g-#{$value} {
     --cols: #{$value};
   }
 }
 
 // Grid layouts
 @if $enable-grid-layouts {
-  @each $class, $prop, $span in $grid-layout-columns {
-    @for $value from 1 through $grid-columns {
-      .#{$class}-#{$value} {
-          #{$prop}: #{$span} $value;
-      }
+  @for $value from 1 through $grid-columns {
+    .col-#{$value} {
+      grid-column: auto / span $value;
+    }
+    .col-start-#{$value} {
+      grid-column-start: $value;
+    }  
+    .col-end-#{$value} {
+      grid-column-end: $value;
     }
   }
      
-  @each $class, $prop, $span in $grid-layout-rows {
-    @for $value from 1 through $grid-rows {
-      .#{$class}-#{$value} {
-        #{$prop}: #{$span} $value;
-      }
+  @for $value from 1 through $grid-rows {
+    .row-#{$value} {
+      grid-row: auto / span $value;
+    }
+  
+    .row-start-#{$value} {
+      grid-row-start: $value;
+    }
+  
+    .row-end-#{$value} {
+      grid-row-end: $value;
     }
   }
 }
