@@ -1,7 +1,7 @@
 .list-none, .list-group, .list-group-links, .list-divider, .list-meta {
   --marker: "";
   --li-ps: 0; 
-  --dd-ms: 0;     
+  --dd-ms: 0;   
 }
 
 .list-flush {

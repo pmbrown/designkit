@@ -1,10 +1,11 @@
 // ------------------------------------------------------------
 // Designkit-resets
 // ------------------------------------------------------------
+@forward "config";
 @use "config" as *;
 $version: '-resets';
 $enable-color-tokens: false;
 $spacing-values: ();
 $border-radius-tokens: ();
-@forward "root";
+@forward "variables";
 @forward "resets";

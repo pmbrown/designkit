@@ -1,9 +1,7 @@
 // ------------------------------------------------------------
-// Configuration
+// Config
 // ------------------------------------------------------------
-$release: '0.7.0-alpha';
-$version: null;
-@forward "functions";
+@forward "system";
 @forward "typography";
 @forward "colors";
 @forward "utilities";

@@ -2,7 +2,7 @@
 // Utilities
 // ------------------------------------------------------------
 @use "sass:map";
-@use "functions" as *;
+@use "system" as *;
 
 // ------------------------------------------------------------
 // Breakpoints
@@ -394,7 +394,7 @@ $object-fit-values: defaults(
 );
 
 // ------------------------------------------------------------
-// Sizes
+// Heights and widths
 // ------------------------------------------------------------
 $sizing-values: () !default;
 $sizing-values: defaults(
@@ -408,6 +408,7 @@ $sizing-values: defaults(
   $sizing-values
 );
 
+// Heights - block-size
 $viewport-heights: () !default;
 $viewport-heights: defaults(
   (
@@ -417,32 +418,8 @@ $viewport-heights: defaults(
   $viewport-heights
 );
 
-$viewport-widths: () !default;
-$viewport-widths: defaults(
-  (
-    "100vw": 100vw,
-    "100dvw": 100dvw,
-  ),
-  $viewport-widths
-);
-
-$height-values:   map.merge($sizing-values, $viewport-heights);
-$width-values:    map.merge($sizing-values, $viewport-widths);
-
-$height-props: (
-  "height": block-size,
-  "min-height": min-block-size,
-  "max-height": max-block-size,
-) !default;
-
-$width-props: (
-  "width": inline-size,
-  "min-width": min-inline-size,
-  "max-width": max-inline-size,
-) !default;
-
+$height-values: map.merge($sizing-values, $viewport-heights);
 $height-calc:   calc(var(--h, 100dvh) - var(--h-sub)) !default;
-$width-calc:    calc(var(--w, 100dvw) - var(--w-sub)) !default;
 
 $variable-heights: (
   "height" block-size var(--height),
@@ -453,6 +430,25 @@ $variable-heights: (
   "max-height-calc" max-block-size $height-calc,
 ) !default;
 
+$height-props: (
+  "height": block-size,
+  "min-height": min-block-size,
+  "max-height": max-block-size,
+) !default;
+
+// Widths - inline-size
+$viewport-widths: () !default;
+$viewport-widths: defaults(
+  (
+    "100vw": 100vw,
+    "100dvw": 100dvw,
+  ),
+  $viewport-widths
+);
+
+$width-values:  map.merge($sizing-values, $viewport-widths);
+$width-calc:    calc(var(--w, 100dvw) - var(--w-sub)) !default;
+
 $variable-widths: (
   "width" inline-size var(--width),
   "min-width" min-inline-size var(--min-width),
@@ -460,4 +456,10 @@ $variable-widths: (
   "width-calc" inline-size $width-calc,
   "min-width-calc" min-inline-size $width-calc,
   "max-width-calc" max-inline-size $width-calc,
+) !default;
+
+$width-props: (
+  "width": inline-size,
+  "min-width": min-inline-size,
+  "max-width": max-inline-size,
 ) !default;

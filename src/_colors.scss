@@ -23,8 +23,8 @@
   color: #fff;
 }
 
-.bg-page {
-  color: var(--fg, var(--text));
+.bg-page, .bg-page-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--canvas)));
   background-color: var(--canvas);
 }
 

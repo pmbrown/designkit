@@ -1,4 +1,4 @@
-.box {
+.box, .box-group * {
   color: var(--box-fg, contrast-color(var(--box-bg, var(--canvas))));
   padding-block: var(--box-py, 1rem);
   padding-inline: var(--box-px, 1.25rem);
@@ -11,7 +11,7 @@
   }
 }
 
-.link-box {
+.link-box, .link-box-group * {
   position: relative;
   cursor: pointer;
   

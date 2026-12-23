@@ -1,14 +1,19 @@
 // ------------------------------------------------------------
-// Functions
+// System 
 // ------------------------------------------------------------
 @use "sass:map";
 @use "sass:meta";
+$release: '0.8.0-alpha';
+$version: null;
+$custom-variables: () !default;
+@mixin system {
+/*! Designkit#{$version} v#{$release} - Copyright (c) 2026 Phil Brown */
+}
 
-//
-// The defaults() function is Bootstrap v6 developers (brilliant) solution for
-// configuring Sass maps for compiling with null values, overrides and new values.
-// See https://getbootstrap.com/docs/6.0/customize/sass/#compile-time-overrides
-//
+// ----------------------------------------------------------
+// Replica of Bootstrap 6 smart function for compiling maps.
+// Copyright 2011-2026 The Bootstrap Authors, MIT Licensed
+// ----------------------------------------------------------
 @function defaults($defaults, $overrides) {
   @if meta.type-of($defaults) == "list" {
     $map: ();

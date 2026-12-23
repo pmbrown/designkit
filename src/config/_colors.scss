@@ -1,7 +1,7 @@
 // ------------------------------------------------------------
 // Colors 
 // ------------------------------------------------------------
-@use "functions" as *;
+@use "system" as *;
 
 // ------------------------------------------------------------
 // Color-scheme
@@ -45,15 +45,22 @@ $colors: defaults(
   (
     "blue": oklch(50% 0.25 250),
     "green": oklch(50% 0.22 160),
-    "red": oklch(52% 0.25 26),
+    "red": oklch(58% 0.23 29),
     "cyan": oklch(82% 0.18 185),
     "yellow": oklch(92% 0.20 99),
     "gray": oklch(80% 0.02 245),
+    "orange": oklch(79% 0.17 70),
+    "purple": oklch(42% 0.19 328),
+    "pink": oklch(72% 0.10 352),
+    "teal": oklch(54% 0.09 194),
+    "slate": oklch(41% 0.12 286),
+    "violetblue": oklch(53% 0.25 301),
+    "firebrick": oklch(48% 0.17 27),
   ),
   $colors
 );
 
-$color-mix:         lab !default;
+$color-mix:         oklch !default;
 $middle-token:      5 !default;
 $color-utilities:   9 !default;
 
@@ -82,52 +89,104 @@ $darken-values: defaults(
 // ------------------------------------------------------------
 // Theme colors
 // ------------------------------------------------------------
-$theme-prefix:    'theme-' !default;
-$theme-blue:      blue !default;
-$theme-green:     green !default;
-$theme-red:       red !default;
-$theme-cyan:      cyan !default;
-$theme-yellow:    yellow !default;
-$theme-gray:      gray !default;
-
 $theme-colors: () !default;
 $theme-colors: defaults(
   (
-    "#{$theme-prefix}#{$theme-blue}": (
+    "theme-blue": (
       "canvas": var(--blue-5),
       "surf-1": var(--blue-5),
       "surf-2": var(--blue-6),
       "surf-3": var(--blue-4),
+      "surf-4": var(--blue-3),
+      "surf-5": var(--blue-7),
     ),
-    "#{$theme-prefix}#{$theme-green}": (
+    "theme-green": (
       "canvas": var(--green-5),
       "surf-1": var(--green-5),
       "surf-2": var(--green-6),
       "surf-3": var(--green-4),
+      "surf-4": var(--green-3),
+      "surf-5": var(--green-7),
     ),
-    "#{$theme-prefix}#{$theme-red}": (
+    "theme-red": (
       "canvas": var(--red-5),
       "surf-1": var(--red-5),
       "surf-2": var(--red-6),
       "surf-3": var(--red-4),
+      "surf-4": var(--red-3),
+      "surf-5": var(--red-7),
     ),
-    "#{$theme-prefix}#{$theme-cyan}": (
+    "theme-cyan": (
       "canvas": var(--cyan-5),
       "surf-1": var(--cyan-5),
       "surf-2": var(--cyan-4),
       "surf-3": var(--cyan-6),
+      "surf-4": var(--cyan-3),
+      "surf-5": var(--cyan-7),
     ),
-    "#{$theme-prefix}#{$theme-yellow}": (
+    "theme-yellow": (
       "canvas": var(--yellow-5),
       "surf-1": var(--yellow-5),
       "surf-2": var(--yellow-4),
       "surf-3": var(--yellow-6),
+      "surf-4": var(--yellow-3),
+      "surf-5": var(--yellow-7),
     ),
-    "#{$theme-prefix}#{$theme-gray}": (
+    "theme-gray": (
       "canvas": var(--gray-5),
       "surf-1": var(--gray-5),
       "surf-2": var(--gray-4),
       "surf-3": var(--gray-6),
+      "surf-4": var(--gray-3),
+      "surf-5": var(--gray-7),
+    ),
+    "theme-orange": (
+      "canvas": var(--orange-5),
+      "surf-1": var(--orange-5),
+      "surf-2": var(--orange-4),
+      "surf-3": var(--orange-6),
+      "surf-4": var(--orange-3),
+      "surf-5": var(--orange-7),
+    ),
+    "theme-purple": (
+      "canvas": var(--purple-5),
+      "surf-1": var(--purple-5),
+      "surf-2": var(--purple-6),
+      "surf-3": var(--purple-4),
+      "surf-4": var(--purple-3),
+      "surf-5": var(--purple-7),
+    ),
+    "theme-pink": (
+      "canvas": var(--pink-5),
+      "surf-1": var(--pink-5),
+      "surf-2": var(--pink-4),
+      "surf-3": var(--pink-6),
+      "surf-4": var(--pink-3),
+      "surf-5": var(--pink-7),
+    ),
+    "theme-teal": (
+      "canvas": var(--teal-5),
+      "surf-1": var(--teal-5),
+      "surf-2": var(--teal-6),
+      "surf-3": var(--teal-4),
+      "surf-4": var(--teal-3),
+      "surf-5": var(--teal-7),
+    ),
+    "theme-violetblue": (
+      "canvas": var(--violetblue-5),
+      "surf-1": var(--violetblue-5),
+      "surf-2": var(--violetblue-6),
+      "surf-3": var(--violetblue-4),
+      "surf-4": var(--violetblue-3),
+      "surf-5": var(--violetblue-7),
+    ),
+    "theme-firebrick": (
+      "canvas": var(--firebrick-5),
+      "surf-1": var(--firebrick-5),
+      "surf-2": var(--firebrick-6),
+      "surf-3": var(--firebrick-4),
+      "surf-4": var(--firebrick-3),
+      "surf-5": var(--firebrick-7),
     ),
   ),
   $theme-colors

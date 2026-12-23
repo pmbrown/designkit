@@ -1,4 +1,4 @@
-/*! Designkit v0.7.0-alpha - Copyright (c) 2026 Phil Brown */
+/*! Designkit v0.8.0-alpha - Copyright (c) 2026 Phil Brown */
 :where(html), :host {
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Noto Sans", "Liberation Sans", sans-serif;
   --text: light-dark(#000, #fff);
@@ -54,65 +54,135 @@
   --surf-4: color-mix(in srgb, CanvasText 30%, var(--canvas));
   --surf-5: color-mix(in srgb, CanvasText 40%, var(--canvas));
   --blue: oklch(50% 0.25 250deg);
-  --blue-1: color-mix(in lab, var(--blue), #fff 70%);
-  --blue-2: color-mix(in lab, var(--blue), #fff 55%);
-  --blue-3: color-mix(in lab, var(--blue), #fff 40%);
-  --blue-4: color-mix(in lab, var(--blue), #fff 20%);
+  --blue-1: color-mix(in oklch, var(--blue), #fff 70%);
+  --blue-2: color-mix(in oklch, var(--blue), #fff 55%);
+  --blue-3: color-mix(in oklch, var(--blue), #fff 40%);
+  --blue-4: color-mix(in oklch, var(--blue), #fff 20%);
   --blue-5: var(--blue);
-  --blue-6: color-mix(in lab, var(--blue), #000 12%);
-  --blue-7: color-mix(in lab, var(--blue), #000 25%);
-  --blue-8: color-mix(in lab, var(--blue), #000 37%);
-  --blue-9: color-mix(in lab, var(--blue), #000 45%);
+  --blue-6: color-mix(in oklch, var(--blue), #000 12%);
+  --blue-7: color-mix(in oklch, var(--blue), #000 25%);
+  --blue-8: color-mix(in oklch, var(--blue), #000 37%);
+  --blue-9: color-mix(in oklch, var(--blue), #000 45%);
   --green: oklch(50% 0.22 160deg);
-  --green-1: color-mix(in lab, var(--green), #fff 70%);
-  --green-2: color-mix(in lab, var(--green), #fff 55%);
-  --green-3: color-mix(in lab, var(--green), #fff 40%);
-  --green-4: color-mix(in lab, var(--green), #fff 20%);
+  --green-1: color-mix(in oklch, var(--green), #fff 70%);
+  --green-2: color-mix(in oklch, var(--green), #fff 55%);
+  --green-3: color-mix(in oklch, var(--green), #fff 40%);
+  --green-4: color-mix(in oklch, var(--green), #fff 20%);
   --green-5: var(--green);
-  --green-6: color-mix(in lab, var(--green), #000 12%);
-  --green-7: color-mix(in lab, var(--green), #000 25%);
-  --green-8: color-mix(in lab, var(--green), #000 37%);
-  --green-9: color-mix(in lab, var(--green), #000 45%);
-  --red: oklch(52% 0.25 26deg);
-  --red-1: color-mix(in lab, var(--red), #fff 70%);
-  --red-2: color-mix(in lab, var(--red), #fff 55%);
-  --red-3: color-mix(in lab, var(--red), #fff 40%);
-  --red-4: color-mix(in lab, var(--red), #fff 20%);
+  --green-6: color-mix(in oklch, var(--green), #000 12%);
+  --green-7: color-mix(in oklch, var(--green), #000 25%);
+  --green-8: color-mix(in oklch, var(--green), #000 37%);
+  --green-9: color-mix(in oklch, var(--green), #000 45%);
+  --red: oklch(58% 0.23 29deg);
+  --red-1: color-mix(in oklch, var(--red), #fff 70%);
+  --red-2: color-mix(in oklch, var(--red), #fff 55%);
+  --red-3: color-mix(in oklch, var(--red), #fff 40%);
+  --red-4: color-mix(in oklch, var(--red), #fff 20%);
   --red-5: var(--red);
-  --red-6: color-mix(in lab, var(--red), #000 12%);
-  --red-7: color-mix(in lab, var(--red), #000 25%);
-  --red-8: color-mix(in lab, var(--red), #000 37%);
-  --red-9: color-mix(in lab, var(--red), #000 45%);
+  --red-6: color-mix(in oklch, var(--red), #000 12%);
+  --red-7: color-mix(in oklch, var(--red), #000 25%);
+  --red-8: color-mix(in oklch, var(--red), #000 37%);
+  --red-9: color-mix(in oklch, var(--red), #000 45%);
   --cyan: oklch(82% 0.18 185deg);
-  --cyan-1: color-mix(in lab, var(--cyan), #fff 70%);
-  --cyan-2: color-mix(in lab, var(--cyan), #fff 55%);
-  --cyan-3: color-mix(in lab, var(--cyan), #fff 40%);
-  --cyan-4: color-mix(in lab, var(--cyan), #fff 20%);
+  --cyan-1: color-mix(in oklch, var(--cyan), #fff 70%);
+  --cyan-2: color-mix(in oklch, var(--cyan), #fff 55%);
+  --cyan-3: color-mix(in oklch, var(--cyan), #fff 40%);
+  --cyan-4: color-mix(in oklch, var(--cyan), #fff 20%);
   --cyan-5: var(--cyan);
-  --cyan-6: color-mix(in lab, var(--cyan), #000 12%);
-  --cyan-7: color-mix(in lab, var(--cyan), #000 25%);
-  --cyan-8: color-mix(in lab, var(--cyan), #000 37%);
-  --cyan-9: color-mix(in lab, var(--cyan), #000 45%);
+  --cyan-6: color-mix(in oklch, var(--cyan), #000 12%);
+  --cyan-7: color-mix(in oklch, var(--cyan), #000 25%);
+  --cyan-8: color-mix(in oklch, var(--cyan), #000 37%);
+  --cyan-9: color-mix(in oklch, var(--cyan), #000 45%);
   --yellow: oklch(92% 0.2 99deg);
-  --yellow-1: color-mix(in lab, var(--yellow), #fff 70%);
-  --yellow-2: color-mix(in lab, var(--yellow), #fff 55%);
-  --yellow-3: color-mix(in lab, var(--yellow), #fff 40%);
-  --yellow-4: color-mix(in lab, var(--yellow), #fff 20%);
+  --yellow-1: color-mix(in oklch, var(--yellow), #fff 70%);
+  --yellow-2: color-mix(in oklch, var(--yellow), #fff 55%);
+  --yellow-3: color-mix(in oklch, var(--yellow), #fff 40%);
+  --yellow-4: color-mix(in oklch, var(--yellow), #fff 20%);
   --yellow-5: var(--yellow);
-  --yellow-6: color-mix(in lab, var(--yellow), #000 12%);
-  --yellow-7: color-mix(in lab, var(--yellow), #000 25%);
-  --yellow-8: color-mix(in lab, var(--yellow), #000 37%);
-  --yellow-9: color-mix(in lab, var(--yellow), #000 45%);
+  --yellow-6: color-mix(in oklch, var(--yellow), #000 12%);
+  --yellow-7: color-mix(in oklch, var(--yellow), #000 25%);
+  --yellow-8: color-mix(in oklch, var(--yellow), #000 37%);
+  --yellow-9: color-mix(in oklch, var(--yellow), #000 45%);
   --gray: oklch(80% 0.02 245deg);
-  --gray-1: color-mix(in lab, var(--gray), #fff 70%);
-  --gray-2: color-mix(in lab, var(--gray), #fff 55%);
-  --gray-3: color-mix(in lab, var(--gray), #fff 40%);
-  --gray-4: color-mix(in lab, var(--gray), #fff 20%);
+  --gray-1: color-mix(in oklch, var(--gray), #fff 70%);
+  --gray-2: color-mix(in oklch, var(--gray), #fff 55%);
+  --gray-3: color-mix(in oklch, var(--gray), #fff 40%);
+  --gray-4: color-mix(in oklch, var(--gray), #fff 20%);
   --gray-5: var(--gray);
-  --gray-6: color-mix(in lab, var(--gray), #000 12%);
-  --gray-7: color-mix(in lab, var(--gray), #000 25%);
-  --gray-8: color-mix(in lab, var(--gray), #000 37%);
-  --gray-9: color-mix(in lab, var(--gray), #000 45%);
+  --gray-6: color-mix(in oklch, var(--gray), #000 12%);
+  --gray-7: color-mix(in oklch, var(--gray), #000 25%);
+  --gray-8: color-mix(in oklch, var(--gray), #000 37%);
+  --gray-9: color-mix(in oklch, var(--gray), #000 45%);
+  --orange: oklch(79% 0.17 70deg);
+  --orange-1: color-mix(in oklch, var(--orange), #fff 70%);
+  --orange-2: color-mix(in oklch, var(--orange), #fff 55%);
+  --orange-3: color-mix(in oklch, var(--orange), #fff 40%);
+  --orange-4: color-mix(in oklch, var(--orange), #fff 20%);
+  --orange-5: var(--orange);
+  --orange-6: color-mix(in oklch, var(--orange), #000 12%);
+  --orange-7: color-mix(in oklch, var(--orange), #000 25%);
+  --orange-8: color-mix(in oklch, var(--orange), #000 37%);
+  --orange-9: color-mix(in oklch, var(--orange), #000 45%);
+  --purple: oklch(42% 0.19 328deg);
+  --purple-1: color-mix(in oklch, var(--purple), #fff 70%);
+  --purple-2: color-mix(in oklch, var(--purple), #fff 55%);
+  --purple-3: color-mix(in oklch, var(--purple), #fff 40%);
+  --purple-4: color-mix(in oklch, var(--purple), #fff 20%);
+  --purple-5: var(--purple);
+  --purple-6: color-mix(in oklch, var(--purple), #000 12%);
+  --purple-7: color-mix(in oklch, var(--purple), #000 25%);
+  --purple-8: color-mix(in oklch, var(--purple), #000 37%);
+  --purple-9: color-mix(in oklch, var(--purple), #000 45%);
+  --pink: oklch(72% 0.1 352deg);
+  --pink-1: color-mix(in oklch, var(--pink), #fff 70%);
+  --pink-2: color-mix(in oklch, var(--pink), #fff 55%);
+  --pink-3: color-mix(in oklch, var(--pink), #fff 40%);
+  --pink-4: color-mix(in oklch, var(--pink), #fff 20%);
+  --pink-5: var(--pink);
+  --pink-6: color-mix(in oklch, var(--pink), #000 12%);
+  --pink-7: color-mix(in oklch, var(--pink), #000 25%);
+  --pink-8: color-mix(in oklch, var(--pink), #000 37%);
+  --pink-9: color-mix(in oklch, var(--pink), #000 45%);
+  --teal: oklch(54% 0.09 194deg);
+  --teal-1: color-mix(in oklch, var(--teal), #fff 70%);
+  --teal-2: color-mix(in oklch, var(--teal), #fff 55%);
+  --teal-3: color-mix(in oklch, var(--teal), #fff 40%);
+  --teal-4: color-mix(in oklch, var(--teal), #fff 20%);
+  --teal-5: var(--teal);
+  --teal-6: color-mix(in oklch, var(--teal), #000 12%);
+  --teal-7: color-mix(in oklch, var(--teal), #000 25%);
+  --teal-8: color-mix(in oklch, var(--teal), #000 37%);
+  --teal-9: color-mix(in oklch, var(--teal), #000 45%);
+  --slate: oklch(41% 0.12 286deg);
+  --slate-1: color-mix(in oklch, var(--slate), #fff 70%);
+  --slate-2: color-mix(in oklch, var(--slate), #fff 55%);
+  --slate-3: color-mix(in oklch, var(--slate), #fff 40%);
+  --slate-4: color-mix(in oklch, var(--slate), #fff 20%);
+  --slate-5: var(--slate);
+  --slate-6: color-mix(in oklch, var(--slate), #000 12%);
+  --slate-7: color-mix(in oklch, var(--slate), #000 25%);
+  --slate-8: color-mix(in oklch, var(--slate), #000 37%);
+  --slate-9: color-mix(in oklch, var(--slate), #000 45%);
+  --violetblue: oklch(53% 0.25 301deg);
+  --violetblue-1: color-mix(in oklch, var(--violetblue), #fff 70%);
+  --violetblue-2: color-mix(in oklch, var(--violetblue), #fff 55%);
+  --violetblue-3: color-mix(in oklch, var(--violetblue), #fff 40%);
+  --violetblue-4: color-mix(in oklch, var(--violetblue), #fff 20%);
+  --violetblue-5: var(--violetblue);
+  --violetblue-6: color-mix(in oklch, var(--violetblue), #000 12%);
+  --violetblue-7: color-mix(in oklch, var(--violetblue), #000 25%);
+  --violetblue-8: color-mix(in oklch, var(--violetblue), #000 37%);
+  --violetblue-9: color-mix(in oklch, var(--violetblue), #000 45%);
+  --firebrick: oklch(48% 0.17 27deg);
+  --firebrick-1: color-mix(in oklch, var(--firebrick), #fff 70%);
+  --firebrick-2: color-mix(in oklch, var(--firebrick), #fff 55%);
+  --firebrick-3: color-mix(in oklch, var(--firebrick), #fff 40%);
+  --firebrick-4: color-mix(in oklch, var(--firebrick), #fff 20%);
+  --firebrick-5: var(--firebrick);
+  --firebrick-6: color-mix(in oklch, var(--firebrick), #000 12%);
+  --firebrick-7: color-mix(in oklch, var(--firebrick), #000 25%);
+  --firebrick-8: color-mix(in oklch, var(--firebrick), #000 37%);
+  --firebrick-9: color-mix(in oklch, var(--firebrick), #000 45%);
 }
 
 * {
@@ -342,7 +412,7 @@
   border-radius: var(--form-radius, 0.188em);
   background-color: var(--form-bg, var(--canvas));
   &:focus {
-    outline: var(--form-outline-width, 1.75px) solid var(--form-outline-color, var(--form-bd-color, var(--surf-3)));
+    outline: var(--form-outline-width, 1.75px) solid var(--form-outline-color, var(--surf-3));
     outline-offset: var(--form-outline-offset, 0);
   }
 }
@@ -381,8 +451,8 @@
 }
 
 ::-webkit-input-placeholder {
-  --placeholder-fg: color-mix(in srgb, contrast-color(var(--form-bg, var(--canvas))), transparent 50%);
-  color: var(--placeholder-fg);
+  color: inherit;
+  opacity: var(--placeholder-op, 0.5);
 }
 
 :where([type=color]),
@@ -396,7 +466,7 @@
 
 :where(input):autofill,
 :where(input):-webkit-autofill {
-  --autofill-bg: 0 0 0 1.5rem color-mix(in srgb, CanvasText 2%, var(--canvas)) inset;
+  --autofill-bg: 0 0 0 1.5rem var(--canvas, inherit) inset;
   -webkit-box-shadow: var(--autofill-bg);
 }
 
@@ -460,6 +530,9 @@
   border-collapse: collapse;
   background-color: var(--table-bg, var(--canvas));
   border-color: var(--table-bd-color, var(--surf-3));
+  th {
+    font-weight: var(--table-th-fw, revert);
+  }
 }
 
 :where(th, td, caption) {
@@ -597,15 +670,15 @@
   font-weight: var(--fw-heavy);
 }
 
-.text-center, .text-center * {
+.text-center {
   text-align: center;
 }
 
-.text-left, .text-left * {
+.text-left {
   text-align: left;
 }
 
-.text-right, .text-right * {
+.text-right {
   text-align: right;
 }
 
@@ -729,6 +802,8 @@
 .btn-outline {
   --btn-fg: CanvasText;
   --btn-bg: transparent;
+  --btn-bg-hover: transparent;
+  --btn-bg-focus: transparent;
 }
 
 .btn-none {
@@ -797,7 +872,7 @@
   }
 }
 
-.box {
+.box, .box-group * {
   color: var(--box-fg, contrast-color(var(--box-bg, var(--canvas))));
   padding-block: var(--box-py, 1rem);
   padding-inline: var(--box-px, 1.25rem);
@@ -809,7 +884,7 @@
   }
 }
 
-.link-box {
+.link-box, .link-box-group * {
   position: relative;
   cursor: pointer;
   a:after {
@@ -1378,8 +1453,8 @@
   color: #fff;
 }
 
-.bg-page {
-  color: var(--fg, var(--text));
+.bg-page, .bg-page-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--canvas)));
   background-color: var(--canvas);
 }
 
@@ -1466,6 +1541,8 @@
   --surf-1: var(--blue-5);
   --surf-2: var(--blue-6);
   --surf-3: var(--blue-4);
+  --surf-4: var(--blue-3);
+  --surf-5: var(--blue-7);
 }
 
 .theme-green {
@@ -1473,6 +1550,8 @@
   --surf-1: var(--green-5);
   --surf-2: var(--green-6);
   --surf-3: var(--green-4);
+  --surf-4: var(--green-3);
+  --surf-5: var(--green-7);
 }
 
 .theme-red {
@@ -1480,6 +1559,8 @@
   --surf-1: var(--red-5);
   --surf-2: var(--red-6);
   --surf-3: var(--red-4);
+  --surf-4: var(--red-3);
+  --surf-5: var(--red-7);
 }
 
 .theme-cyan {
@@ -1487,6 +1568,8 @@
   --surf-1: var(--cyan-5);
   --surf-2: var(--cyan-4);
   --surf-3: var(--cyan-6);
+  --surf-4: var(--cyan-3);
+  --surf-5: var(--cyan-7);
 }
 
 .theme-yellow {
@@ -1494,6 +1577,8 @@
   --surf-1: var(--yellow-5);
   --surf-2: var(--yellow-4);
   --surf-3: var(--yellow-6);
+  --surf-4: var(--yellow-3);
+  --surf-5: var(--yellow-7);
 }
 
 .theme-gray {
@@ -1501,6 +1586,62 @@
   --surf-1: var(--gray-5);
   --surf-2: var(--gray-4);
   --surf-3: var(--gray-6);
+  --surf-4: var(--gray-3);
+  --surf-5: var(--gray-7);
+}
+
+.theme-orange {
+  --canvas: var(--orange-5);
+  --surf-1: var(--orange-5);
+  --surf-2: var(--orange-4);
+  --surf-3: var(--orange-6);
+  --surf-4: var(--orange-3);
+  --surf-5: var(--orange-7);
+}
+
+.theme-purple {
+  --canvas: var(--purple-5);
+  --surf-1: var(--purple-5);
+  --surf-2: var(--purple-6);
+  --surf-3: var(--purple-4);
+  --surf-4: var(--purple-3);
+  --surf-5: var(--purple-7);
+}
+
+.theme-pink {
+  --canvas: var(--pink-5);
+  --surf-1: var(--pink-5);
+  --surf-2: var(--pink-4);
+  --surf-3: var(--pink-6);
+  --surf-4: var(--pink-3);
+  --surf-5: var(--pink-7);
+}
+
+.theme-teal {
+  --canvas: var(--teal-5);
+  --surf-1: var(--teal-5);
+  --surf-2: var(--teal-6);
+  --surf-3: var(--teal-4);
+  --surf-4: var(--teal-3);
+  --surf-5: var(--teal-7);
+}
+
+.theme-violetblue {
+  --canvas: var(--violetblue-5);
+  --surf-1: var(--violetblue-5);
+  --surf-2: var(--violetblue-6);
+  --surf-3: var(--violetblue-4);
+  --surf-4: var(--violetblue-3);
+  --surf-5: var(--violetblue-7);
+}
+
+.theme-firebrick {
+  --canvas: var(--firebrick-5);
+  --surf-1: var(--firebrick-5);
+  --surf-2: var(--firebrick-6);
+  --surf-3: var(--firebrick-4);
+  --surf-4: var(--firebrick-3);
+  --surf-5: var(--firebrick-7);
 }
 
 .theme-reset {
@@ -1810,6 +1951,356 @@
   background-color: var(--gray-9);
 }
 
+.bg-orange, .bg-orange-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange)));
+  background-color: var(--orange);
+}
+
+.bg-orange-1, .bg-orange-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-1)));
+  background-color: var(--orange-1);
+}
+
+.bg-orange-2, .bg-orange-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-2)));
+  background-color: var(--orange-2);
+}
+
+.bg-orange-3, .bg-orange-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-3)));
+  background-color: var(--orange-3);
+}
+
+.bg-orange-4, .bg-orange-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-4)));
+  background-color: var(--orange-4);
+}
+
+.bg-orange-5, .bg-orange-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-5)));
+  background-color: var(--orange-5);
+}
+
+.bg-orange-6, .bg-orange-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-6)));
+  background-color: var(--orange-6);
+}
+
+.bg-orange-7, .bg-orange-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-7)));
+  background-color: var(--orange-7);
+}
+
+.bg-orange-8, .bg-orange-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-8)));
+  background-color: var(--orange-8);
+}
+
+.bg-orange-9, .bg-orange-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--orange-9)));
+  background-color: var(--orange-9);
+}
+
+.bg-purple, .bg-purple-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple)));
+  background-color: var(--purple);
+}
+
+.bg-purple-1, .bg-purple-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-1)));
+  background-color: var(--purple-1);
+}
+
+.bg-purple-2, .bg-purple-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-2)));
+  background-color: var(--purple-2);
+}
+
+.bg-purple-3, .bg-purple-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-3)));
+  background-color: var(--purple-3);
+}
+
+.bg-purple-4, .bg-purple-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-4)));
+  background-color: var(--purple-4);
+}
+
+.bg-purple-5, .bg-purple-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-5)));
+  background-color: var(--purple-5);
+}
+
+.bg-purple-6, .bg-purple-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-6)));
+  background-color: var(--purple-6);
+}
+
+.bg-purple-7, .bg-purple-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-7)));
+  background-color: var(--purple-7);
+}
+
+.bg-purple-8, .bg-purple-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-8)));
+  background-color: var(--purple-8);
+}
+
+.bg-purple-9, .bg-purple-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--purple-9)));
+  background-color: var(--purple-9);
+}
+
+.bg-pink, .bg-pink-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink)));
+  background-color: var(--pink);
+}
+
+.bg-pink-1, .bg-pink-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-1)));
+  background-color: var(--pink-1);
+}
+
+.bg-pink-2, .bg-pink-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-2)));
+  background-color: var(--pink-2);
+}
+
+.bg-pink-3, .bg-pink-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-3)));
+  background-color: var(--pink-3);
+}
+
+.bg-pink-4, .bg-pink-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-4)));
+  background-color: var(--pink-4);
+}
+
+.bg-pink-5, .bg-pink-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-5)));
+  background-color: var(--pink-5);
+}
+
+.bg-pink-6, .bg-pink-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-6)));
+  background-color: var(--pink-6);
+}
+
+.bg-pink-7, .bg-pink-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-7)));
+  background-color: var(--pink-7);
+}
+
+.bg-pink-8, .bg-pink-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-8)));
+  background-color: var(--pink-8);
+}
+
+.bg-pink-9, .bg-pink-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--pink-9)));
+  background-color: var(--pink-9);
+}
+
+.bg-teal, .bg-teal-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal)));
+  background-color: var(--teal);
+}
+
+.bg-teal-1, .bg-teal-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-1)));
+  background-color: var(--teal-1);
+}
+
+.bg-teal-2, .bg-teal-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-2)));
+  background-color: var(--teal-2);
+}
+
+.bg-teal-3, .bg-teal-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-3)));
+  background-color: var(--teal-3);
+}
+
+.bg-teal-4, .bg-teal-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-4)));
+  background-color: var(--teal-4);
+}
+
+.bg-teal-5, .bg-teal-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-5)));
+  background-color: var(--teal-5);
+}
+
+.bg-teal-6, .bg-teal-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-6)));
+  background-color: var(--teal-6);
+}
+
+.bg-teal-7, .bg-teal-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-7)));
+  background-color: var(--teal-7);
+}
+
+.bg-teal-8, .bg-teal-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-8)));
+  background-color: var(--teal-8);
+}
+
+.bg-teal-9, .bg-teal-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--teal-9)));
+  background-color: var(--teal-9);
+}
+
+.bg-slate, .bg-slate-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate)));
+  background-color: var(--slate);
+}
+
+.bg-slate-1, .bg-slate-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-1)));
+  background-color: var(--slate-1);
+}
+
+.bg-slate-2, .bg-slate-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-2)));
+  background-color: var(--slate-2);
+}
+
+.bg-slate-3, .bg-slate-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-3)));
+  background-color: var(--slate-3);
+}
+
+.bg-slate-4, .bg-slate-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-4)));
+  background-color: var(--slate-4);
+}
+
+.bg-slate-5, .bg-slate-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-5)));
+  background-color: var(--slate-5);
+}
+
+.bg-slate-6, .bg-slate-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-6)));
+  background-color: var(--slate-6);
+}
+
+.bg-slate-7, .bg-slate-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-7)));
+  background-color: var(--slate-7);
+}
+
+.bg-slate-8, .bg-slate-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-8)));
+  background-color: var(--slate-8);
+}
+
+.bg-slate-9, .bg-slate-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--slate-9)));
+  background-color: var(--slate-9);
+}
+
+.bg-violetblue, .bg-violetblue-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue)));
+  background-color: var(--violetblue);
+}
+
+.bg-violetblue-1, .bg-violetblue-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-1)));
+  background-color: var(--violetblue-1);
+}
+
+.bg-violetblue-2, .bg-violetblue-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-2)));
+  background-color: var(--violetblue-2);
+}
+
+.bg-violetblue-3, .bg-violetblue-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-3)));
+  background-color: var(--violetblue-3);
+}
+
+.bg-violetblue-4, .bg-violetblue-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-4)));
+  background-color: var(--violetblue-4);
+}
+
+.bg-violetblue-5, .bg-violetblue-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-5)));
+  background-color: var(--violetblue-5);
+}
+
+.bg-violetblue-6, .bg-violetblue-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-6)));
+  background-color: var(--violetblue-6);
+}
+
+.bg-violetblue-7, .bg-violetblue-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-7)));
+  background-color: var(--violetblue-7);
+}
+
+.bg-violetblue-8, .bg-violetblue-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-8)));
+  background-color: var(--violetblue-8);
+}
+
+.bg-violetblue-9, .bg-violetblue-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--violetblue-9)));
+  background-color: var(--violetblue-9);
+}
+
+.bg-firebrick, .bg-firebrick-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick)));
+  background-color: var(--firebrick);
+}
+
+.bg-firebrick-1, .bg-firebrick-1-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-1)));
+  background-color: var(--firebrick-1);
+}
+
+.bg-firebrick-2, .bg-firebrick-2-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-2)));
+  background-color: var(--firebrick-2);
+}
+
+.bg-firebrick-3, .bg-firebrick-3-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-3)));
+  background-color: var(--firebrick-3);
+}
+
+.bg-firebrick-4, .bg-firebrick-4-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-4)));
+  background-color: var(--firebrick-4);
+}
+
+.bg-firebrick-5, .bg-firebrick-5-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-5)));
+  background-color: var(--firebrick-5);
+}
+
+.bg-firebrick-6, .bg-firebrick-6-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-6)));
+  background-color: var(--firebrick-6);
+}
+
+.bg-firebrick-7, .bg-firebrick-7-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-7)));
+  background-color: var(--firebrick-7);
+}
+
+.bg-firebrick-8, .bg-firebrick-8-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-8)));
+  background-color: var(--firebrick-8);
+}
+
+.bg-firebrick-9, .bg-firebrick-9-active:is(:hover, :focus-visible) {
+  color: var(--fg, contrast-color(var(--firebrick-9)));
+  background-color: var(--firebrick-9);
+}
+
 .bd-blue, .bd-blue-active:is(:hover, :focus-visible) {
   border-color: var(--blue);
 }
@@ -2048,6 +2539,286 @@
 
 .bd-gray-9, .bd-gray-9-active:is(:hover, :focus-visible) {
   border-color: var(--gray-9);
+}
+
+.bd-orange, .bd-orange-active:is(:hover, :focus-visible) {
+  border-color: var(--orange);
+}
+
+.bd-orange-1, .bd-orange-1-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-1);
+}
+
+.bd-orange-2, .bd-orange-2-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-2);
+}
+
+.bd-orange-3, .bd-orange-3-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-3);
+}
+
+.bd-orange-4, .bd-orange-4-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-4);
+}
+
+.bd-orange-5, .bd-orange-5-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-5);
+}
+
+.bd-orange-6, .bd-orange-6-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-6);
+}
+
+.bd-orange-7, .bd-orange-7-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-7);
+}
+
+.bd-orange-8, .bd-orange-8-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-8);
+}
+
+.bd-orange-9, .bd-orange-9-active:is(:hover, :focus-visible) {
+  border-color: var(--orange-9);
+}
+
+.bd-purple, .bd-purple-active:is(:hover, :focus-visible) {
+  border-color: var(--purple);
+}
+
+.bd-purple-1, .bd-purple-1-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-1);
+}
+
+.bd-purple-2, .bd-purple-2-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-2);
+}
+
+.bd-purple-3, .bd-purple-3-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-3);
+}
+
+.bd-purple-4, .bd-purple-4-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-4);
+}
+
+.bd-purple-5, .bd-purple-5-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-5);
+}
+
+.bd-purple-6, .bd-purple-6-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-6);
+}
+
+.bd-purple-7, .bd-purple-7-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-7);
+}
+
+.bd-purple-8, .bd-purple-8-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-8);
+}
+
+.bd-purple-9, .bd-purple-9-active:is(:hover, :focus-visible) {
+  border-color: var(--purple-9);
+}
+
+.bd-pink, .bd-pink-active:is(:hover, :focus-visible) {
+  border-color: var(--pink);
+}
+
+.bd-pink-1, .bd-pink-1-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-1);
+}
+
+.bd-pink-2, .bd-pink-2-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-2);
+}
+
+.bd-pink-3, .bd-pink-3-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-3);
+}
+
+.bd-pink-4, .bd-pink-4-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-4);
+}
+
+.bd-pink-5, .bd-pink-5-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-5);
+}
+
+.bd-pink-6, .bd-pink-6-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-6);
+}
+
+.bd-pink-7, .bd-pink-7-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-7);
+}
+
+.bd-pink-8, .bd-pink-8-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-8);
+}
+
+.bd-pink-9, .bd-pink-9-active:is(:hover, :focus-visible) {
+  border-color: var(--pink-9);
+}
+
+.bd-teal, .bd-teal-active:is(:hover, :focus-visible) {
+  border-color: var(--teal);
+}
+
+.bd-teal-1, .bd-teal-1-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-1);
+}
+
+.bd-teal-2, .bd-teal-2-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-2);
+}
+
+.bd-teal-3, .bd-teal-3-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-3);
+}
+
+.bd-teal-4, .bd-teal-4-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-4);
+}
+
+.bd-teal-5, .bd-teal-5-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-5);
+}
+
+.bd-teal-6, .bd-teal-6-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-6);
+}
+
+.bd-teal-7, .bd-teal-7-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-7);
+}
+
+.bd-teal-8, .bd-teal-8-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-8);
+}
+
+.bd-teal-9, .bd-teal-9-active:is(:hover, :focus-visible) {
+  border-color: var(--teal-9);
+}
+
+.bd-slate, .bd-slate-active:is(:hover, :focus-visible) {
+  border-color: var(--slate);
+}
+
+.bd-slate-1, .bd-slate-1-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-1);
+}
+
+.bd-slate-2, .bd-slate-2-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-2);
+}
+
+.bd-slate-3, .bd-slate-3-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-3);
+}
+
+.bd-slate-4, .bd-slate-4-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-4);
+}
+
+.bd-slate-5, .bd-slate-5-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-5);
+}
+
+.bd-slate-6, .bd-slate-6-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-6);
+}
+
+.bd-slate-7, .bd-slate-7-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-7);
+}
+
+.bd-slate-8, .bd-slate-8-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-8);
+}
+
+.bd-slate-9, .bd-slate-9-active:is(:hover, :focus-visible) {
+  border-color: var(--slate-9);
+}
+
+.bd-violetblue, .bd-violetblue-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue);
+}
+
+.bd-violetblue-1, .bd-violetblue-1-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-1);
+}
+
+.bd-violetblue-2, .bd-violetblue-2-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-2);
+}
+
+.bd-violetblue-3, .bd-violetblue-3-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-3);
+}
+
+.bd-violetblue-4, .bd-violetblue-4-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-4);
+}
+
+.bd-violetblue-5, .bd-violetblue-5-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-5);
+}
+
+.bd-violetblue-6, .bd-violetblue-6-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-6);
+}
+
+.bd-violetblue-7, .bd-violetblue-7-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-7);
+}
+
+.bd-violetblue-8, .bd-violetblue-8-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-8);
+}
+
+.bd-violetblue-9, .bd-violetblue-9-active:is(:hover, :focus-visible) {
+  border-color: var(--violetblue-9);
+}
+
+.bd-firebrick, .bd-firebrick-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick);
+}
+
+.bd-firebrick-1, .bd-firebrick-1-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-1);
+}
+
+.bd-firebrick-2, .bd-firebrick-2-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-2);
+}
+
+.bd-firebrick-3, .bd-firebrick-3-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-3);
+}
+
+.bd-firebrick-4, .bd-firebrick-4-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-4);
+}
+
+.bd-firebrick-5, .bd-firebrick-5-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-5);
+}
+
+.bd-firebrick-6, .bd-firebrick-6-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-6);
+}
+
+.bd-firebrick-7, .bd-firebrick-7-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-7);
+}
+
+.bd-firebrick-8, .bd-firebrick-8-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-8);
+}
+
+.bd-firebrick-9, .bd-firebrick-9-active:is(:hover, :focus-visible) {
+  border-color: var(--firebrick-9);
 }
 
 .outline-blue:focus, .outline-blue:focus * {
@@ -2290,6 +3061,286 @@
   outline-color: var(--gray-9);
 }
 
+.outline-orange:focus, .outline-orange:focus * {
+  outline-color: var(--orange);
+}
+
+.outline-orange-1:focus, .outline-orange-1:focus * {
+  outline-color: var(--orange-1);
+}
+
+.outline-orange-2:focus, .outline-orange-2:focus * {
+  outline-color: var(--orange-2);
+}
+
+.outline-orange-3:focus, .outline-orange-3:focus * {
+  outline-color: var(--orange-3);
+}
+
+.outline-orange-4:focus, .outline-orange-4:focus * {
+  outline-color: var(--orange-4);
+}
+
+.outline-orange-5:focus, .outline-orange-5:focus * {
+  outline-color: var(--orange-5);
+}
+
+.outline-orange-6:focus, .outline-orange-6:focus * {
+  outline-color: var(--orange-6);
+}
+
+.outline-orange-7:focus, .outline-orange-7:focus * {
+  outline-color: var(--orange-7);
+}
+
+.outline-orange-8:focus, .outline-orange-8:focus * {
+  outline-color: var(--orange-8);
+}
+
+.outline-orange-9:focus, .outline-orange-9:focus * {
+  outline-color: var(--orange-9);
+}
+
+.outline-purple:focus, .outline-purple:focus * {
+  outline-color: var(--purple);
+}
+
+.outline-purple-1:focus, .outline-purple-1:focus * {
+  outline-color: var(--purple-1);
+}
+
+.outline-purple-2:focus, .outline-purple-2:focus * {
+  outline-color: var(--purple-2);
+}
+
+.outline-purple-3:focus, .outline-purple-3:focus * {
+  outline-color: var(--purple-3);
+}
+
+.outline-purple-4:focus, .outline-purple-4:focus * {
+  outline-color: var(--purple-4);
+}
+
+.outline-purple-5:focus, .outline-purple-5:focus * {
+  outline-color: var(--purple-5);
+}
+
+.outline-purple-6:focus, .outline-purple-6:focus * {
+  outline-color: var(--purple-6);
+}
+
+.outline-purple-7:focus, .outline-purple-7:focus * {
+  outline-color: var(--purple-7);
+}
+
+.outline-purple-8:focus, .outline-purple-8:focus * {
+  outline-color: var(--purple-8);
+}
+
+.outline-purple-9:focus, .outline-purple-9:focus * {
+  outline-color: var(--purple-9);
+}
+
+.outline-pink:focus, .outline-pink:focus * {
+  outline-color: var(--pink);
+}
+
+.outline-pink-1:focus, .outline-pink-1:focus * {
+  outline-color: var(--pink-1);
+}
+
+.outline-pink-2:focus, .outline-pink-2:focus * {
+  outline-color: var(--pink-2);
+}
+
+.outline-pink-3:focus, .outline-pink-3:focus * {
+  outline-color: var(--pink-3);
+}
+
+.outline-pink-4:focus, .outline-pink-4:focus * {
+  outline-color: var(--pink-4);
+}
+
+.outline-pink-5:focus, .outline-pink-5:focus * {
+  outline-color: var(--pink-5);
+}
+
+.outline-pink-6:focus, .outline-pink-6:focus * {
+  outline-color: var(--pink-6);
+}
+
+.outline-pink-7:focus, .outline-pink-7:focus * {
+  outline-color: var(--pink-7);
+}
+
+.outline-pink-8:focus, .outline-pink-8:focus * {
+  outline-color: var(--pink-8);
+}
+
+.outline-pink-9:focus, .outline-pink-9:focus * {
+  outline-color: var(--pink-9);
+}
+
+.outline-teal:focus, .outline-teal:focus * {
+  outline-color: var(--teal);
+}
+
+.outline-teal-1:focus, .outline-teal-1:focus * {
+  outline-color: var(--teal-1);
+}
+
+.outline-teal-2:focus, .outline-teal-2:focus * {
+  outline-color: var(--teal-2);
+}
+
+.outline-teal-3:focus, .outline-teal-3:focus * {
+  outline-color: var(--teal-3);
+}
+
+.outline-teal-4:focus, .outline-teal-4:focus * {
+  outline-color: var(--teal-4);
+}
+
+.outline-teal-5:focus, .outline-teal-5:focus * {
+  outline-color: var(--teal-5);
+}
+
+.outline-teal-6:focus, .outline-teal-6:focus * {
+  outline-color: var(--teal-6);
+}
+
+.outline-teal-7:focus, .outline-teal-7:focus * {
+  outline-color: var(--teal-7);
+}
+
+.outline-teal-8:focus, .outline-teal-8:focus * {
+  outline-color: var(--teal-8);
+}
+
+.outline-teal-9:focus, .outline-teal-9:focus * {
+  outline-color: var(--teal-9);
+}
+
+.outline-slate:focus, .outline-slate:focus * {
+  outline-color: var(--slate);
+}
+
+.outline-slate-1:focus, .outline-slate-1:focus * {
+  outline-color: var(--slate-1);
+}
+
+.outline-slate-2:focus, .outline-slate-2:focus * {
+  outline-color: var(--slate-2);
+}
+
+.outline-slate-3:focus, .outline-slate-3:focus * {
+  outline-color: var(--slate-3);
+}
+
+.outline-slate-4:focus, .outline-slate-4:focus * {
+  outline-color: var(--slate-4);
+}
+
+.outline-slate-5:focus, .outline-slate-5:focus * {
+  outline-color: var(--slate-5);
+}
+
+.outline-slate-6:focus, .outline-slate-6:focus * {
+  outline-color: var(--slate-6);
+}
+
+.outline-slate-7:focus, .outline-slate-7:focus * {
+  outline-color: var(--slate-7);
+}
+
+.outline-slate-8:focus, .outline-slate-8:focus * {
+  outline-color: var(--slate-8);
+}
+
+.outline-slate-9:focus, .outline-slate-9:focus * {
+  outline-color: var(--slate-9);
+}
+
+.outline-violetblue:focus, .outline-violetblue:focus * {
+  outline-color: var(--violetblue);
+}
+
+.outline-violetblue-1:focus, .outline-violetblue-1:focus * {
+  outline-color: var(--violetblue-1);
+}
+
+.outline-violetblue-2:focus, .outline-violetblue-2:focus * {
+  outline-color: var(--violetblue-2);
+}
+
+.outline-violetblue-3:focus, .outline-violetblue-3:focus * {
+  outline-color: var(--violetblue-3);
+}
+
+.outline-violetblue-4:focus, .outline-violetblue-4:focus * {
+  outline-color: var(--violetblue-4);
+}
+
+.outline-violetblue-5:focus, .outline-violetblue-5:focus * {
+  outline-color: var(--violetblue-5);
+}
+
+.outline-violetblue-6:focus, .outline-violetblue-6:focus * {
+  outline-color: var(--violetblue-6);
+}
+
+.outline-violetblue-7:focus, .outline-violetblue-7:focus * {
+  outline-color: var(--violetblue-7);
+}
+
+.outline-violetblue-8:focus, .outline-violetblue-8:focus * {
+  outline-color: var(--violetblue-8);
+}
+
+.outline-violetblue-9:focus, .outline-violetblue-9:focus * {
+  outline-color: var(--violetblue-9);
+}
+
+.outline-firebrick:focus, .outline-firebrick:focus * {
+  outline-color: var(--firebrick);
+}
+
+.outline-firebrick-1:focus, .outline-firebrick-1:focus * {
+  outline-color: var(--firebrick-1);
+}
+
+.outline-firebrick-2:focus, .outline-firebrick-2:focus * {
+  outline-color: var(--firebrick-2);
+}
+
+.outline-firebrick-3:focus, .outline-firebrick-3:focus * {
+  outline-color: var(--firebrick-3);
+}
+
+.outline-firebrick-4:focus, .outline-firebrick-4:focus * {
+  outline-color: var(--firebrick-4);
+}
+
+.outline-firebrick-5:focus, .outline-firebrick-5:focus * {
+  outline-color: var(--firebrick-5);
+}
+
+.outline-firebrick-6:focus, .outline-firebrick-6:focus * {
+  outline-color: var(--firebrick-6);
+}
+
+.outline-firebrick-7:focus, .outline-firebrick-7:focus * {
+  outline-color: var(--firebrick-7);
+}
+
+.outline-firebrick-8:focus, .outline-firebrick-8:focus * {
+  outline-color: var(--firebrick-8);
+}
+
+.outline-firebrick-9:focus, .outline-firebrick-9:focus * {
+  outline-color: var(--firebrick-9);
+}
+
 .fg-blue, .fg-blue-active:is(:hover, :focus-visible) {
   color: var(--blue);
 }
@@ -2528,6 +3579,286 @@
 
 .fg-gray-9, .fg-gray-9-active:is(:hover, :focus-visible) {
   color: var(--gray-9);
+}
+
+.fg-orange, .fg-orange-active:is(:hover, :focus-visible) {
+  color: var(--orange);
+}
+
+.fg-orange-1, .fg-orange-1-active:is(:hover, :focus-visible) {
+  color: var(--orange-1);
+}
+
+.fg-orange-2, .fg-orange-2-active:is(:hover, :focus-visible) {
+  color: var(--orange-2);
+}
+
+.fg-orange-3, .fg-orange-3-active:is(:hover, :focus-visible) {
+  color: var(--orange-3);
+}
+
+.fg-orange-4, .fg-orange-4-active:is(:hover, :focus-visible) {
+  color: var(--orange-4);
+}
+
+.fg-orange-5, .fg-orange-5-active:is(:hover, :focus-visible) {
+  color: var(--orange-5);
+}
+
+.fg-orange-6, .fg-orange-6-active:is(:hover, :focus-visible) {
+  color: var(--orange-6);
+}
+
+.fg-orange-7, .fg-orange-7-active:is(:hover, :focus-visible) {
+  color: var(--orange-7);
+}
+
+.fg-orange-8, .fg-orange-8-active:is(:hover, :focus-visible) {
+  color: var(--orange-8);
+}
+
+.fg-orange-9, .fg-orange-9-active:is(:hover, :focus-visible) {
+  color: var(--orange-9);
+}
+
+.fg-purple, .fg-purple-active:is(:hover, :focus-visible) {
+  color: var(--purple);
+}
+
+.fg-purple-1, .fg-purple-1-active:is(:hover, :focus-visible) {
+  color: var(--purple-1);
+}
+
+.fg-purple-2, .fg-purple-2-active:is(:hover, :focus-visible) {
+  color: var(--purple-2);
+}
+
+.fg-purple-3, .fg-purple-3-active:is(:hover, :focus-visible) {
+  color: var(--purple-3);
+}
+
+.fg-purple-4, .fg-purple-4-active:is(:hover, :focus-visible) {
+  color: var(--purple-4);
+}
+
+.fg-purple-5, .fg-purple-5-active:is(:hover, :focus-visible) {
+  color: var(--purple-5);
+}
+
+.fg-purple-6, .fg-purple-6-active:is(:hover, :focus-visible) {
+  color: var(--purple-6);
+}
+
+.fg-purple-7, .fg-purple-7-active:is(:hover, :focus-visible) {
+  color: var(--purple-7);
+}
+
+.fg-purple-8, .fg-purple-8-active:is(:hover, :focus-visible) {
+  color: var(--purple-8);
+}
+
+.fg-purple-9, .fg-purple-9-active:is(:hover, :focus-visible) {
+  color: var(--purple-9);
+}
+
+.fg-pink, .fg-pink-active:is(:hover, :focus-visible) {
+  color: var(--pink);
+}
+
+.fg-pink-1, .fg-pink-1-active:is(:hover, :focus-visible) {
+  color: var(--pink-1);
+}
+
+.fg-pink-2, .fg-pink-2-active:is(:hover, :focus-visible) {
+  color: var(--pink-2);
+}
+
+.fg-pink-3, .fg-pink-3-active:is(:hover, :focus-visible) {
+  color: var(--pink-3);
+}
+
+.fg-pink-4, .fg-pink-4-active:is(:hover, :focus-visible) {
+  color: var(--pink-4);
+}
+
+.fg-pink-5, .fg-pink-5-active:is(:hover, :focus-visible) {
+  color: var(--pink-5);
+}
+
+.fg-pink-6, .fg-pink-6-active:is(:hover, :focus-visible) {
+  color: var(--pink-6);
+}
+
+.fg-pink-7, .fg-pink-7-active:is(:hover, :focus-visible) {
+  color: var(--pink-7);
+}
+
+.fg-pink-8, .fg-pink-8-active:is(:hover, :focus-visible) {
+  color: var(--pink-8);
+}
+
+.fg-pink-9, .fg-pink-9-active:is(:hover, :focus-visible) {
+  color: var(--pink-9);
+}
+
+.fg-teal, .fg-teal-active:is(:hover, :focus-visible) {
+  color: var(--teal);
+}
+
+.fg-teal-1, .fg-teal-1-active:is(:hover, :focus-visible) {
+  color: var(--teal-1);
+}
+
+.fg-teal-2, .fg-teal-2-active:is(:hover, :focus-visible) {
+  color: var(--teal-2);
+}
+
+.fg-teal-3, .fg-teal-3-active:is(:hover, :focus-visible) {
+  color: var(--teal-3);
+}
+
+.fg-teal-4, .fg-teal-4-active:is(:hover, :focus-visible) {
+  color: var(--teal-4);
+}
+
+.fg-teal-5, .fg-teal-5-active:is(:hover, :focus-visible) {
+  color: var(--teal-5);
+}
+
+.fg-teal-6, .fg-teal-6-active:is(:hover, :focus-visible) {
+  color: var(--teal-6);
+}
+
+.fg-teal-7, .fg-teal-7-active:is(:hover, :focus-visible) {
+  color: var(--teal-7);
+}
+
+.fg-teal-8, .fg-teal-8-active:is(:hover, :focus-visible) {
+  color: var(--teal-8);
+}
+
+.fg-teal-9, .fg-teal-9-active:is(:hover, :focus-visible) {
+  color: var(--teal-9);
+}
+
+.fg-slate, .fg-slate-active:is(:hover, :focus-visible) {
+  color: var(--slate);
+}
+
+.fg-slate-1, .fg-slate-1-active:is(:hover, :focus-visible) {
+  color: var(--slate-1);
+}
+
+.fg-slate-2, .fg-slate-2-active:is(:hover, :focus-visible) {
+  color: var(--slate-2);
+}
+
+.fg-slate-3, .fg-slate-3-active:is(:hover, :focus-visible) {
+  color: var(--slate-3);
+}
+
+.fg-slate-4, .fg-slate-4-active:is(:hover, :focus-visible) {
+  color: var(--slate-4);
+}
+
+.fg-slate-5, .fg-slate-5-active:is(:hover, :focus-visible) {
+  color: var(--slate-5);
+}
+
+.fg-slate-6, .fg-slate-6-active:is(:hover, :focus-visible) {
+  color: var(--slate-6);
+}
+
+.fg-slate-7, .fg-slate-7-active:is(:hover, :focus-visible) {
+  color: var(--slate-7);
+}
+
+.fg-slate-8, .fg-slate-8-active:is(:hover, :focus-visible) {
+  color: var(--slate-8);
+}
+
+.fg-slate-9, .fg-slate-9-active:is(:hover, :focus-visible) {
+  color: var(--slate-9);
+}
+
+.fg-violetblue, .fg-violetblue-active:is(:hover, :focus-visible) {
+  color: var(--violetblue);
+}
+
+.fg-violetblue-1, .fg-violetblue-1-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-1);
+}
+
+.fg-violetblue-2, .fg-violetblue-2-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-2);
+}
+
+.fg-violetblue-3, .fg-violetblue-3-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-3);
+}
+
+.fg-violetblue-4, .fg-violetblue-4-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-4);
+}
+
+.fg-violetblue-5, .fg-violetblue-5-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-5);
+}
+
+.fg-violetblue-6, .fg-violetblue-6-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-6);
+}
+
+.fg-violetblue-7, .fg-violetblue-7-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-7);
+}
+
+.fg-violetblue-8, .fg-violetblue-8-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-8);
+}
+
+.fg-violetblue-9, .fg-violetblue-9-active:is(:hover, :focus-visible) {
+  color: var(--violetblue-9);
+}
+
+.fg-firebrick, .fg-firebrick-active:is(:hover, :focus-visible) {
+  color: var(--firebrick);
+}
+
+.fg-firebrick-1, .fg-firebrick-1-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-1);
+}
+
+.fg-firebrick-2, .fg-firebrick-2-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-2);
+}
+
+.fg-firebrick-3, .fg-firebrick-3-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-3);
+}
+
+.fg-firebrick-4, .fg-firebrick-4-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-4);
+}
+
+.fg-firebrick-5, .fg-firebrick-5-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-5);
+}
+
+.fg-firebrick-6, .fg-firebrick-6-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-6);
+}
+
+.fg-firebrick-7, .fg-firebrick-7-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-7);
+}
+
+.fg-firebrick-8, .fg-firebrick-8-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-8);
+}
+
+.fg-firebrick-9, .fg-firebrick-9-active:is(:hover, :focus-visible) {
+  color: var(--firebrick-9);
 }
 
 .container,
@@ -4442,13 +5773,13 @@
   .fw-heavy-xl {
     font-weight: 800;
   }
-  .text-center-xl, .text-center-xl * {
+  .text-center-xl {
     text-align: center;
   }
-  .text-left-xl, .text-left-xl * {
+  .text-left-xl {
     text-align: left;
   }
-  .text-right-xl, .text-right-xl * {
+  .text-right-xl {
     text-align: right;
   }
   .text-balance-xl, .text-balance-xl * {
@@ -6290,13 +7621,13 @@
   .fw-heavy-lg {
     font-weight: 800;
   }
-  .text-center-lg, .text-center-lg * {
+  .text-center-lg {
     text-align: center;
   }
-  .text-left-lg, .text-left-lg * {
+  .text-left-lg {
     text-align: left;
   }
-  .text-right-lg, .text-right-lg * {
+  .text-right-lg {
     text-align: right;
   }
   .text-balance-lg, .text-balance-lg * {
@@ -8138,13 +9469,13 @@
   .fw-heavy-md {
     font-weight: 800;
   }
-  .text-center-md, .text-center-md * {
+  .text-center-md {
     text-align: center;
   }
-  .text-left-md, .text-left-md * {
+  .text-left-md {
     text-align: left;
   }
-  .text-right-md, .text-right-md * {
+  .text-right-md {
     text-align: right;
   }
   .text-balance-md, .text-balance-md * {
@@ -9986,13 +11317,13 @@
   .fw-heavy-sm {
     font-weight: 800;
   }
-  .text-center-sm, .text-center-sm * {
+  .text-center-sm {
     text-align: center;
   }
-  .text-left-sm, .text-left-sm * {
+  .text-left-sm {
     text-align: left;
   }
-  .text-right-sm, .text-right-sm * {
+  .text-right-sm {
     text-align: right;
   }
   .text-balance-sm, .text-balance-sm * {
@@ -11834,13 +13165,13 @@
   .fw-heavy-xs {
     font-weight: 800;
   }
-  .text-center-xs, .text-center-xs * {
+  .text-center-xs {
     text-align: center;
   }
-  .text-left-xs, .text-left-xs * {
+  .text-left-xs {
     text-align: left;
   }
-  .text-right-xs, .text-right-xs * {
+  .text-right-xs {
     text-align: right;
   }
   .text-balance-xs, .text-balance-xs * {

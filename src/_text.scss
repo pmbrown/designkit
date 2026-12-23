@@ -47,8 +47,14 @@
   }
 }
 
-@each $name, $prop, $value in $text-align-wrap {
+@each $name, $value in $text-align {
+  .text-#{$name} {
+    text-align: #{$value};
+  }
+}
+
+@each $name, $value in $text-wrap {
   .text-#{$name}, .text-#{$name} * {
-    text-#{$prop}: #{$name};
+    text-wrap: #{$value};
   }
 }

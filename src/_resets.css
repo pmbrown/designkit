@@ -231,7 +231,7 @@
   background-color: var(--form-bg, var(--canvas));
   
   &:focus {
-    outline: var(--form-outline-width, 1.75px) solid var(--form-outline-color, var(--form-bd-color, var(--surf-3)));
+    outline: var(--form-outline-width, 1.75px) solid var(--form-outline-color, var(--surf-3));
     outline-offset: var(--form-outline-offset, 0);
   }
 }
@@ -270,8 +270,8 @@
 }
 
 ::-webkit-input-placeholder {
-  --placeholder-fg: color-mix(in srgb, contrast-color(var(--form-bg, var(--canvas))), transparent 50%);
-  color: var(--placeholder-fg);
+  color: inherit;
+  opacity: var(--placeholder-op, 0.5);
 }
 
 :where([type=color]),
@@ -285,7 +285,7 @@
 
 :where(input):autofill,
 :where(input):-webkit-autofill {
-  --autofill-bg: 0 0 0 1.5rem color-mix(in srgb, CanvasText 2%, var(--canvas)) inset;
+  --autofill-bg: 0 0 0 1.5rem var(--canvas, inherit) inset;
   -webkit-box-shadow: var(--autofill-bg);
 }
 
@@ -352,6 +352,9 @@
   border-collapse: collapse;
   background-color: var(--table-bg, var(--canvas));
   border-color: var(--table-bd-color, var(--surf-3));
+  th {
+    font-weight: var(--table-th-fw, revert);
+  }
 }
 
 :where(th, td, caption) {

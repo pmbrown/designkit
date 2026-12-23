@@ -1,11 +1,10 @@
 // ------------------------------------------------------------
-// Root
+// CSS variables
 // ------------------------------------------------------------
 @use "config" as *;
+@include system;
 
-/*! Designkit#{$version} v#{$release} - Copyright (c) 2026 Phil Brown */
-
-#{$root-variables} {
+:where(html), :host {
   @each $name, $value in $font-stack {
     --#{$name}: #{$value};
   }
@@ -34,7 +33,7 @@
     --rd-#{$name}: #{$value};
   }
 
-  @each $name, $value in $custom-tokens {
+  @each $name, $value in $custom-variables {
     #{$name}: #{$value};
   }
 

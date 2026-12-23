@@ -25,6 +25,8 @@
 .btn-outline {
   --btn-fg: CanvasText;
   --btn-bg: transparent;
+  --btn-bg-hover: transparent;
+  --btn-bg-focus: transparent;
 }
 
 .btn-none {

@@ -1,13 +1,7 @@
 // ------------------------------------------------------------
 // Typography 
 // ------------------------------------------------------------
-@use "functions" as *;
-$custom-tokens: () !default;
-
-// ------------------------------------------------------------
-// CSS variables wrapper (used for all tokens)
-// ------------------------------------------------------------
-$root-variables: ':where(html), :host' !default;
+@use "system" as *;
 
 // ------------------------------------------------------------
 // Font family
@@ -78,12 +72,18 @@ $font-weights: defaults(
 );
 
 // ------------------------------------------------------------
-// Text-align and text-wrap
+// Text-align
 // ------------------------------------------------------------
-$text-align-wrap: (
-  "center": align,
-  "left": align,
-  "right": align,
-  "balance": wrap,
-  "pretty": wrap,
+$text-align: (
+  "center": center,
+  "left": left,
+  "right": right,
+) !default;
+
+// ------------------------------------------------------------
+// Text-wrap
+// ------------------------------------------------------------
+$text-wrap: (
+  "balance": balance,
+  "pretty": pretty,
 ) !default;
